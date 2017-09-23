@@ -2,6 +2,7 @@ The script is a json file with csv strings in it. In the current version of Tala
 - **Spawners:** contains all the defined spawners in the game
 - **Boss:** contains the sequence of events the boss do based on its health. 
 The following code show an example of how the json file look:
+
 `
 {
     "spawners":{
