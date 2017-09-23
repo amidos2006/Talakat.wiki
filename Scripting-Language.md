@@ -92,3 +92,8 @@ The "boss" section consists of multiple objects that defines the behavior of the
     }
 }
 ```
+
+The position label contain two numbers where each of them is the position of the boss with respect to the screen, while health contains the number of frames the boss will stay alive. The script section contains sequence of events that fires in order based on the current boss health. For example: `"health":"1"` means if the boss is full health, while `"health":"0.5"` means the boss have 50% health. The events is a comma separated value that force the boss to do something. Here a extensive list of all the events that are supported in the current version of Talakat:
+- **spawn event:** spawns the following spawner name. The following two values can be used to shoot the spawner into a certain direction. For example: `spawn, spiral, 1, 270` means spawn a "spiral" spawner and give it speed equal to 1 pixel/frame with a direction equal to 270 degrees.
+- **clear event:** clear the following name from the map. The name can be a spawner name, "bullets", or "spawners". If you write a "spawner name", all the spawners with that name will be deleted, "bullets" clears all the bullets on the screen, while "spawners" clear all the spawners on the screen.
+
