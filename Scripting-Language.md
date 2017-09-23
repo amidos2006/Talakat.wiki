@@ -41,15 +41,16 @@ The **Spawners** consists of name of spawner and its parameters such as:
 ```
 
 There is multiple different parameter for the spawners here a list of all of them:
+### 
 - **spawnPattern:**
 - **patternTime:**
 - **patternRepeat:**
-
+### 
 - **spawnerPhase:**
 - **spawnerRadius:**
 - **spawnedNumber:**
 - **spawnedAngle:**
-
+### 
 - **spawnedRadius:**
 - **spawnedColor:**
 - **spawnedSpeed:**
