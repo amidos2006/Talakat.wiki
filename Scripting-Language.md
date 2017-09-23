@@ -13,3 +13,26 @@ The following code show the structure of the json file:
     }
 }
 ```
+
+The **Spawners** consists of name of spawner and its parameters such as:
+```
+{
+    "spawners":{
+        "spiral":{
+            "pattern":["bullet"],
+            "patternTime":"4",
+            "spawnerPhase":"0, 360, 2, 0, circle",
+            "spawnedSpeed":"2",
+            "spawnedNumber":"2",
+            "spawnedAngle":"360"
+        },
+        "3bullets":{
+            "pattern":["bullet"],
+            "patternRepeat":"1",
+            "spawnedAngle":"30",
+            "spawnedNumber":"3",
+            "spawnedSpeed": "4"
+        }
+    }
+}
+```
