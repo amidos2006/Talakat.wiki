@@ -42,18 +42,22 @@ The **Spawners** consists of name of spawner and its parameters such as:
 
 There is multiple different parameter for the spawners here a list of all of them:
 ### Spawner Parameters 
-*Parameters affecting the current spawner*
-- **spawnPattern:**
-- **patternTime:**
-- **patternRepeat:**
-- **spawnerPhase:**
-- **spawnerRadius:**
+*(Parameters affecting the current spawner)*
+- **spawnPattern:** an array of all the objects this spawner will spawn in order. It can be "bullet" (generate a bullet) or "wait" (don't generate anything) or any defined spawner (generate the spawner).
+- **patternTime:** an integer number shows how many frames required before the spawner spawns the next object in spawnPattern array (the engine runs in play mode at 60 frames per second).
+- **patternRepeat:** an integer number shows how many times to spawn before the spawner dies (0 means forever).
+- **spawnerPhase:** a comma separated values (csv) that represent the current spawner phase (in degrees) (default is 0). These csv are used in all the next parameters and they will be explained afterwards.
+- **spawnerRadius:** a csv that represent the current spawner radius (does it spawn directly from the center or away from the it?).
 
 ### Spawned Parameters
-- **spawnedNumber:**
-- **spawnedAngle:**
-- **spawnedSpeed:**
+*(Parameters affecting the spawned object)*
+- **spawnedNumber:** a csv that represent the number of the spawned object (you can use it to spawn more than one bullet at the same frame). 
+- **spawnedAngle:** a csv that represent the angle (in degrees) where the spawned object are spawned over. For example if "spawnedNumber" is 3 and "spawnedAngle" is 360, this means each spawned object have 120 (360/3) degrees between them.
+- **spawnedSpeed:** a csv that represent the speed (in pixels/frame) of the spawned object.
 
 ### Bullet Parameters
-- **bulletRadius:**
-- **bulletColor:**
+*(Parameters affecting the spawned object if its a bullet)*
+- **bulletRadius:** a csv that represent the radius (in pixels) of the generated bullets.
+- **bulletColor:** a csv that represent the color (as RGB integer) of the spawned bullet.
+
+The comma separated values (csv) represent how this parameter updates over time. It can be constant value by just using an integer instead of csv. Here is the full list of the values: `minimum value, maximum value, rate of change, rate of update, type`.
