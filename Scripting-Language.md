@@ -1,3 +1,4 @@
+## Script Architecture
 The script is a json file with csv strings in it. In the current version of Talakat, the script consists of two sections:
 - **Spawners:** contains all the defined spawners in the game
 - **Boss:** contains the sequence of events the boss do based on its health. 
@@ -14,6 +15,7 @@ The following code show the structure of the json file:
 }
 ```
 
+## Spawners Section
 The **Spawners** consists of name of spawner and its parameters such as:
 ```
 {
@@ -66,3 +68,5 @@ The comma separated values (csv) represent how this parameter updates over time.
 - **rate:** is an integer number added to the current value on every update.
 - **time:** is an integer number representing how many frames before this value get updated.
 - **type:** is a string representing what will happen when the current value reach "minValue" or "maxValue". The type can be "none", "circle", or "reverse". "none" means nothing will happen it will stick at this value, "circle" means the value will be reseted to minimum or maximum, "reverse" means the rate will be multiplied by -1 to change the direction of change.
+
+## Boss Section
