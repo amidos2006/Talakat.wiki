@@ -60,4 +60,9 @@ There is multiple different parameter for the spawners here a list of all of the
 - **bulletRadius:** a csv that represent the radius (in pixels) of the generated bullets.
 - **bulletColor:** a csv that represent the color (as RGB integer) of the spawned bullet.
 
-The comma separated values (csv) represent how this parameter updates over time. It can be constant value by just using an integer instead of csv. Here is the full list of the values: `minimum value, maximum value, rate of change, rate of update, type`.
+The comma separated values (csv) represent how this parameter updates over time. It can be constant value by just using an integer instead of csv. Here is the full list of the values: `minValue, maxValue, rate, time, type`.
+- **minValue:** is the minimum value this parameter can have.
+- **maxValue:** is the maximum value this parameter can have.
+- **rate:** is an integer number added to the current value on every update.
+- **time:** is an integer number representing how many frames before this value get updated.
+- **type:** is a string representing what will happen when the current value reach "minValue" or "maxValue". The type can be "none", "circle", or "reverse". "none" means nothing will happen it will stick at this value, "circle" means the value will be reseted to minimum or maximum, "reverse" means the rate will be multiplied by -1 to change the direction of change.
