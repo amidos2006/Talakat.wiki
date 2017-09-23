@@ -34,5 +34,8 @@ The **Spawners** consists of name of spawner and its parameters such as:
             "spawnedSpeed": "4"
         }
     }
+    "boss":{
+        ...
+    }
 }
 ```
