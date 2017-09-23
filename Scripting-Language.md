@@ -70,3 +70,25 @@ The comma separated values (csv) represent how this parameter updates over time.
 - **type:** is a string representing what will happen when the current value reach "minValue" or "maxValue". The type can be "none", "circle", or "reverse". "none" means nothing will happen it will stick at this value, "circle" means the value will be reseted to minimum or maximum, "reverse" means the rate will be multiplied by -1 to change the direction of change.
 
 ## Boss Section
+The "boss" section consists of multiple objects that defines the behavior of the boss, for example:
+```
+{
+    "spawners":{
+        ...
+    },
+    "boss":{
+        "position": "0.5,0.25"
+        "health": "3000"
+        "script":[
+            {
+                "health":"1",
+                "events":["spawn, spiral"]
+            },
+            {
+                "health":"0.5",
+                "events":["clear, spawners", "spawn, spiral, 1, 270"]
+            }
+        ]
+    }
+}
+```
